@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <title>Objeto de Aprendizaje: Fútbol</title>
+ 
+</head>
+<body>
+
+  <header>
+    <h1>Conociendo el Fútbol</h1>
+    <p>Explora, aprende y participa en una actividad interactiva</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>🎯 Objetivos de Aprendizaje</h2>
+      <ul>
+        <li>Conocer reglas y posiciones básicas del fútbol</li>
+        <li>Fomentar el trabajo en equipo y el respeto</li>
+        <li>Aplicar conocimientos en una actividad creativa</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>📘 Contenidos</h2>
+      <p><strong>Historia:</strong> El fútbol moderno nació en Inglaterra en el siglo XIX. En 1930 se jugó el primer Mundial, ganado por Uruguay.</p>
+<li><a href="https://es.wikipedia.org/wiki/Fútbol" target="_blank">Artículo wikipedia: Historia del fútbol</a></li>
+      <p><strong>Reglas:</strong> 11 jugadores, dos tiempos de 45 minutos, faltas y tiros (penal, esquina, banda).</p>
+<li><a href="https://www.youtube.com/watch?v=kvoBVwaroxM" target="_blank">Mirar Video: ¿Cómo se juega al fútbol?</a></li>
+<p><strong>Posiciones:</strong> arquero, defensores, mediocampistas y delanteros.</p>
+<li><a href="https://www.youtube.com/watch?v=9AlK77POFaU" target="_blank">Mirar Video: ¿Posiciones y tácticas en el fútbol?</a></li>
+      <p><strong>Valores:</strong> respeto, trabajo en equipo, juego limpio, esfuerzo.</p>
+    </section>
+
+    <section>
+      <h2>📝 Actividad: Diseña tu Equipo Ideal</h2>
+      <p>Responde: ¿Cómo formarías tu equipo ideal? ¿Qué valores destacarías? ¿Qué formación táctica usarías?</p>
+
+      <textarea id="respuesta" placeholder="Escribe aquí tu respuesta..."></textarea><br>
+	  <button onclick="mostrarResultado()">Enviar respuesta</button>
+	   <div id="resultado">
+        ✅ ¡Gracias por participar! Tu respuesta fue registrada localmente en esta página.
+      </div>
+	  </section>
+
+    <section>
+      <h2>📊 Evaluación</h2>
+      <ul>
+        <li>¿Identificaste correctamente las posiciones?</li>
+        <li>¿Explicaste tu formación táctica?</li>
+        <li>¿Usaste valores del fútbol en tu equipo?</li>
+        <li>¿Fuiste creativo?</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🔗 Recursos</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/watch?v=kvoBVwaroxM" target="_blank">Mirar Video: ¿Cómo se juega al fútbol?</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Fútbol" target="_blank">Artículo wikipedia: Historia del fútbol</a></li>
+		<li><a href="https://www.youtube.com/watch?v=9AlK77POFaU" target="_blank">Mirar Video: ¿Posiciones y tácticas en el fútbol?</a></li>
+      </ul>
+    </section>
+	
+		
+	<footer style="font-family: sans-serif; font-size: 14px; margin-top: 40px;">
+  <p>
+    Autor: Darvin Olivera<br>
+    Este recurso está licenciado bajo una licencia 
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer">
+      Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)
+    </a>.
+  </p>
+  <p>
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="license noopener noreferrer">
+      <img alt="Licencia Creative Commons" style="height: 22px; vertical-align: middle;" 
+      src="https://mirrors.creativecommons.org/presskit/icons/cc.svg">
+      <img alt="Atribución" style="height: 22px; vertical-align: middle;" 
+      src="https://mirrors.creativecommons.org/presskit/icons/by.svg">
+      <img alt="Compartir igual" style="height: 22px; vertical-align: middle;" 
+      src="https://mirrors.creativecommons.org/presskit/icons/sa.svg">
+    </a>
+  </p>
+</footer>
+
+  </main>
+<script>
+    function mostrarResultado() {
+      const respuesta = document.getElementById("respuesta").value.trim();
+      if (respuesta === "") {
+        alert("Por favor, escribe tu respuesta antes de enviar.");
+        return;
+		
+      }
+      document.getElementById("resultado").style.display = "block";
+	  console.log("Respuesta del usuario:", respuesta);
+    }
+  </script>
+</body>
+</html>
